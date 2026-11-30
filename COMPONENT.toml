@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-memory-manager"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "Physical frame allocator with contiguous allocation, region reservation, and statistics for SigmaOS"
+upstream = []
+
+[contract]
+provides = ["frame-allocator", "memory-regions", "mem-stats"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Buddy allocator, NUMA awareness, and page-table integration"

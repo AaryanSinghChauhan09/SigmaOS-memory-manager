@@ -1,0 +1,22 @@
+[package]
+name = "sigmaos_memory_manager"
+version = "0.1.0"
+edition = "2021"
+authors = ["SigmaOS Team"]
+description = "Physical frame allocator and memory region management for SigmaOS"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-memory-manager"
+readme = "README.md"
+keywords = ["memory", "allocator", "paging", "os"]
+categories = ["os", "memory-management"]
+
+[dependencies]
+thiserror = "1.0"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.dev]
+opt-level = 0
+debug = false
+incremental = false
