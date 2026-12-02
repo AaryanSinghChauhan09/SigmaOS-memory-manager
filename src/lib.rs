@@ -10,6 +10,10 @@ use std::collections::BTreeMap;
 /// Page/frame size used throughout the allocator.
 pub const FRAME_SIZE: usize = 4096;
 
+pub mod vmem;
+
+pub use vmem::{AddressSpace, Mapping, PageFlags, VmemError, PAGE_SIZE};
+
 /// Allocation errors.
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
 pub enum MemError {
