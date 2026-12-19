@@ -1,6 +1,6 @@
 ---
 name: sigmaos-memory-manager-maintenance
-description: Maintain SigmaOS-memory-manager (system): Physical frame allocator with contiguous allocation, region reservation, and statistics for SigmaOS
+description: "Maintain SigmaOS-memory-manager (system): Physical frame allocator with contiguous allocation, region reservation, and statistics for SigmaOS"
 ---
 
 # SigmaOS-memory-manager Maintenance & Parity Skill
