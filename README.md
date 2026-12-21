@@ -29,5 +29,4 @@ cargo fmt
 
 ## See Also
 
-- [SigmaOS-allocators](https://github.com/AaryanSinghChauhan09/SigmaOS-allocators) — kernel heap allocators
 - [SigmaOS-vfs](https://github.com/AaryanSinghChauhan09/SigmaOS-vfs) — virtual filesystem layer
