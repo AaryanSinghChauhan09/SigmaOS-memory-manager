@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-memory-manager` code, tests, manifest
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "frame-allocator", "memory-regions", "mem-stats" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** Compiles and passes AAA unit tests
+- **Next Milestone:** Buddy allocator, NUMA awareness, and page-table integration
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ a43c4b7; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
