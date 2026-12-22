@@ -6,7 +6,7 @@ Physical frame allocator with contiguous allocation, region reservation, and sta
 
 SigmaOS-memory-manager is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `frame-allocator` `memory-regions` `mem-stats`
+**Provides:** `frame-allocator`, `memory-regions`, `mem-stats`
 
 **Depends on:** (none)
 
