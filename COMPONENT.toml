@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Physical frame allocator with contiguous allocation, region reservation, and statistics for SigmaOS"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
